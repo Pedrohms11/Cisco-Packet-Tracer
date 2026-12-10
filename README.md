@@ -240,8 +240,13 @@ Neste cenário, os PCs estão interligados a um servidor DNS por meio de um swit
 
 **Imagens:**
 - [ ] Imagem 1 — Ping do PC .3 para o PC .2
+  <img width="886" height="707" alt="image" src="https://github.com/user-attachments/assets/fe28ba4c-ea82-4f96-8cf4-44303166deb4" />
+
 - [ ] Imagem 2 — Ping do PC .3 para os PCs .3, .4 e .5
+<img width="886" height="694" alt="image" src="https://github.com/user-attachments/assets/e9a9e5ad-80fd-4833-be5d-e73395f778c3" />
+
 - [ ] Imagem 3 — Resolução de nomes DNS
+<img width="886" height="689" alt="image" src="https://github.com/user-attachments/assets/2c5ebcda-a97b-4b91-93b6-850ac9a9b2d3" />
 
 ---
 
